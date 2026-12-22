@@ -15,7 +15,7 @@ Upload the contents of `dist/` to any static host. If the host allows it, send u
 
 ## Go live on GitHub Pages
 
-Every push to `main` builds and deploys the site (`.github/workflows/deploy.yml`). In the repository's **Settings > Pages**, the source must be **GitHub Actions**. To use your own domain, add it on that page and create a repository variable `VITE_BASE` with the value `/`. To receive form enquiries directly, add a variable `VITE_FORM_ENDPOINT`.
+Live at https://hruthikreigns.github.io/mv-builders/. Every push to `main` builds the site and publishes it to the `gh-pages` branch (`.github/workflows/deploy.yml`). In **Settings > Pages**, the source is **Deploy from a branch**, `gh-pages`, `/ (root)`. To use your own domain, add it on that page, put a `CNAME` file with the domain in `public/`, and create a repository variable `VITE_BASE` with the value `/`. To receive form enquiries directly, add a variable `VITE_FORM_ENDPOINT`.
 
 ## Edit the content
 
